@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>HealthWise AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+    <h3>🏥 HealthWise AI</h3>
+
+</nav>
+
+<div class="container">
+
+    <h1>HealthWise AI</h1>
+
+    <h2>
+        Your Intelligent Health Awareness &
+        Early Risk Assessment Assistant
+    </h2>
+
+    <p>
+        Supporting SDG 3: Good Health and Well-Being.
+        Learn healthy habits, understand common health concerns,
+        and take proactive steps toward a healthier life.
+    </p>
+
+</div>
+
+<section class="tips">
+
+    <h2>🌱 Healthy Daily Habits</h2>
+
+    <div class="tip-card">
+        💧 Drink 2–3 liters of water every day.
+    </div>
+
+    <div class="tip-card">
+        😴 Sleep 7–9 hours each night.
+    </div>
+
+    <div class="tip-card">
+        🏃 Exercise for at least 30 minutes daily.
+    </div>
+
+    <div class="tip-card">
+        🥗 Eat a balanced diet rich in fruits and vegetables.
+    </div>
+
+</section>
+
+<section class="tips">
+
+    <h2>🩺 Common Health Concerns</h2>
+
+    <div class="tip-card">🤒 Fever & Viral Infections</div>
+
+    <div class="tip-card">🤕 Headaches</div>
+
+    <div class="tip-card">🧠 Stress & Anxiety</div>
+
+    <div class="tip-card">🌸 Menstrual Health</div>
+
+    <div class="tip-card">💪 Muscle Cramps</div>
+
+    <div class="tip-card">🦠 Sore Throat</div>
+
+</section>
+
+<div style="margin:50px;">
+
+    <a href="analyzer.html">
+
+        <button>
+            Start Health Assessment →
+        </button>
+
+    </a>
+
+</div>
+
+<footer>
+
+    <p>
+        HealthWise AI Prototype<br>
+        Supporting SDG 3: Good Health and Well-Being
+    </p>
+
+</footer>
+
+</body>
+
+</html>
